@@ -1,0 +1,101 @@
+{
+  "HQ": {
+    "name": "HQ",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "address": "Headquarters - Connaught Place, Delhi",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": true,
+    "is_default": true,
+    "is_starting_point": false
+  },
+  "North": {
+    "name": "North",
+    "lat": 28.65,
+    "lon": 77.23,
+    "address": "North Delhi Hub",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": true,
+    "is_default": false,
+    "is_starting_point": false
+  },
+  "South": {
+    "name": "South",
+    "lat": 28.55,
+    "lon": 77.2,
+    "address": "South Delhi Hub",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": true,
+    "is_default": false,
+    "is_starting_point": false
+  },
+  "East": {
+    "name": "East",
+    "lat": 28.6,
+    "lon": 77.3,
+    "address": "East Delhi Hub",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": true,
+    "is_default": false,
+    "is_starting_point": false
+  },
+  "West": {
+    "name": "West",
+    "lat": 28.7,
+    "lon": 77.1,
+    "address": "West Delhi Hub",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": true,
+    "is_default": false,
+    "is_starting_point": false
+  },
+  "Central": {
+    "name": "Central",
+    "lat": 28.63,
+    "lon": 77.25,
+    "address": "Central Delhi Hub",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": true,
+    "is_default": false,
+    "is_starting_point": false
+  },
+  "Mahipalpur": {
+    "name": "Mahipalpur",
+    "lat": 28.6138954,
+    "lon": 77.2090057,
+    "address": "New Delhi, Delhi, India",
+    "delivery_time": 5,
+    "priority": 1,
+    "notes": "",
+    "is_default": false,
+    "is_starting_point": true
+  },
+  "MAHIPALPUR": {
+    "name": "MAHIPALPUR",
+    "lat": 28.545957,
+    "lon": 77.126427,
+    "address": "(28.545957, 77.126427)",
+    "delivery_time": 14,
+    "priority": 2,
+    "notes": "",
+    "is_default": false,
+    "is_starting_point": false
+  },
+  "NORTH1": {
+    "name": "NORTH1",
+    "lat": 28.65,
+    "lon": 77.209,
+    "address": "(28.65, 77.209)",
+    "delivery_time": 5,
+    "priority": 3,
+    "notes": "",
+    "is_default": false,
+    "is_starting_point": false
+  }
+}
